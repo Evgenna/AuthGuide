@@ -1,0 +1,6 @@
+@AuthGuide_HostAddress = http://localhost:5210
+
+GET {{AuthGuide_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
